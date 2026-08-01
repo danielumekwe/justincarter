@@ -7,16 +7,19 @@ const TEAM = [
     name: "Jon Line",
     title: "Senior Process Engineer",
     gradient: "bg-gradient-to-br from-orange-300 via-orange-500 to-[#2a1608]",
+    image: "/images/team-jon.jpg",
   },
   {
     name: "Justin Carter",
     title: "CEO",
     gradient: "bg-gradient-to-br from-orange-300 via-orange-500 to-[#2a1608]",
+    image: "/images/team-justin.jpg",
   },
   {
     name: "Sara Prova",
     title: "Senior Process Engineer",
     gradient: "bg-gradient-to-br from-orange-300 via-orange-500 to-[#2a1608]",
+    image: "/images/team-sara.jpg",
   },
   {
     name: "Amara Okafor",

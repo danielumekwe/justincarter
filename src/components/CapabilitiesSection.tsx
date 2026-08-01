@@ -36,11 +36,11 @@ export default function CapabilitiesSection() {
             {CAPABILITIES.map(({ icon: Icon, label }) => (
               <div
                 key={label}
-                className="flex h-[200px] w-[220px] flex-shrink-0 flex-col items-center justify-center gap-3 rounded-2xl bg-[#141414] p-6 text-center"
+                className="flex h-[170px] w-[160px] flex-shrink-0 flex-col items-center justify-center gap-3 rounded-2xl bg-[#141414] p-4 text-center transition-transform duration-300 ease-out hover:-translate-y-2 hover:rotate-1 hover:shadow-xl sm:h-[185px] sm:w-[190px] sm:p-6 lg:h-[200px] lg:w-[220px]"
               >
                 <Icon className="h-8 w-8 text-white" strokeWidth={1.5} />
                 <span className="h-6 w-px bg-white/30" />
-                <span className="font-heading text-lg font-medium text-white">{label}</span>
+                <span className="font-heading text-base font-medium text-white sm:text-lg">{label}</span>
               </div>
             ))}
           </ScrollCarousel>

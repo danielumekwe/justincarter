@@ -41,3 +41,16 @@ body {
 .animate-fade-in-up {
   animation: fade-in-up 400ms ease both;
 }
+
+@keyframes preloader-sweep {
+  0% {
+    transform: translateX(-125%);
+  }
+  100% {
+    transform: translateX(320%);
+  }
+}
+
+.animate-preloader-sweep {
+  animation: preloader-sweep 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}

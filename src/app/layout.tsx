@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Outfit } from "next/font/google";
+import Preloader from "@/components/Preloader";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -17,6 +18,9 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Justin Carter Engineering",
   description: "Justin Carter Engineering — offshore and industrial engineering services.",
+  icons: {
+    icon: "/logo/favicon.png",
+  },
 };
 
 export default function RootLayout({
@@ -29,7 +33,10 @@ export default function RootLayout({
       lang="en"
       className={`${outfit.variable} ${inter.variable} h-full scroll-smooth antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <Preloader />
+        {children}
+      </body>
     </html>
   );
 }

@@ -36,7 +36,7 @@ export default function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-white/90 transition-colors hover:text-orange-500"
+              className="text-base font-medium text-white transition-colors hover:text-orange-500"
             >
               {link.label}
             </Link>
